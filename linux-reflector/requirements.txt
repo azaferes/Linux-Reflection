@@ -1,6 +1,0 @@
-zeroconf
-cryptography
-av
-PySide6-Essentials
-numpy
-sounddevice
