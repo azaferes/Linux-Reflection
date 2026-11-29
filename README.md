@@ -1,4 +1,4 @@
-<p align="center"><img src="icon-256.png" width="128" alt="Linux Reflector icon"></p>
+<p align="center"><img src="icon-2048.png" width="128" alt="Linux Reflector icon"></p>
 
 # Linux Reflector
 
